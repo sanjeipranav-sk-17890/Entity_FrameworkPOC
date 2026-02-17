@@ -1,0 +1,22 @@
+<Application
+    x:Class="EFCorePlayground.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:EFCorePlayground.Converters">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
+            </ResourceDictionary.MergedDictionaries>
+            
+            <!-- Converters -->
+            <converters:ObjectToBoolConverter x:Key="ObjectToBoolConverter"/>
+            
+            <!-- Custom Resources -->
+            <SolidColorBrush x:Key="SuccessColor" Color="#4CAF50"/>
+            <SolidColorBrush x:Key="ErrorColor" Color="#F44336"/>
+            <SolidColorBrush x:Key="WarningColor" Color="#FF9800"/>
+            <SolidColorBrush x:Key="InfoColor" Color="#2196F3"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
